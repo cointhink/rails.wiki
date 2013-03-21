@@ -16,6 +16,7 @@ Description: Calculate the arbitrage opportunity between the given exchanges. At
 
 # JSON-RPC
 Post a json document to the base url and get a json document in return.
+
 Base url: https://cointhink.com/api/v1/jsonrpc
 
 # Methods
