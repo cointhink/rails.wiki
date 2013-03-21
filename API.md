@@ -21,7 +21,9 @@ Output
 ```
 { 
   "jsonrpc" : "2.0"
-  "result"  : { "trades" : [ 
+  "result"  : { "markets": ["mtgox", "btce", "bitfloor"],
+                "order_book": {"id": "12bu32", date: "2013-03-02T12:12:10Z"},
+                "trades" : [ 
                   { market: "btce", action: "buy", 
                     amount: {amount: 40.0, currency: "btc"}, 
                     value: {amount: 15.5, currency: "usd"}, 
