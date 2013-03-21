@@ -21,6 +21,15 @@ Path: /orderbookset/<id>
 
 Description: Retrieve the set of orderbooks for the given id, or the most recent orderbook set if no <id> is given.
 
+
+## Exchanges
+
+https://cointhink.com/api/v1/exchanges
+
+Path: /exchanges
+
+Description: Return a list of bitcoin exchanges known. This list includes each exchange's short-name for use with other API method calls.
+
 # JSON-RPC
 Post a json document to the base url and get a json document in return.
 
