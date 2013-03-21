@@ -1,6 +1,6 @@
 # Overview of v1 API
 
-The API has some REST URLs for common queries, and a JSONRPC interface for more complex operations.
+The API has a [REST][rest] interface for common queries, and a [JSONRPC][jsonrpc] interface for more complex operations.
 
 # REST
 
