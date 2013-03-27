@@ -20,8 +20,7 @@ done
 
 ## Bitcoin-Central
 
-## Bitcoin-24
-Mar 2013 daily volume: 
+## Bitcoin-24 (EURO)
 https://bitcoin-24.com/user_api
 
 ## icbit.se
