@@ -13,6 +13,9 @@ Base url: https://cointhink.com/api/v0/jsonrpc
 ## Arbitrage
 
 Input
+### exchanges: an array of strings for each exchange to consider
+### currency: currency to use for buying and selling BTC
+
 ```
 {
   "jsonrpc" : "2.0",
