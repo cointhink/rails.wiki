@@ -17,7 +17,8 @@ Input
 {
   "jsonrpc" : "2.0",
   "method"  : "arbitrage",
-  "params"  : { "exchanges": ["mtgox", "btce", "bitfloor"] }
+  "params"  : { "exchanges": ["mtgox", "btce", "bitfloor"],
+                "currencies": ["usd", "btc"] }
 }
 ```
 
@@ -32,7 +33,7 @@ Output
                 "balance_in": {"amount": 2549.99, "currency": "usd"},
                 "balance_out": {"amount": 2626.78, "currency": "usd"},
                 "trades" : [ 
-                  { market: "btce", action: "buy", 
+                  { exchange: "btce", market: "usd/btc", action: "buy", 
                     in: {amount: 40.0, currency: "btc"}, 
                     price: {amount: 15.5, currency: "usd"}, 
                     out: {amount: 150, currency: "usd"} }
