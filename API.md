@@ -32,7 +32,7 @@ Output
                 "trades" : [ 
                   { market: "btce", action: "buy", 
                     in: {amount: 40.0, currency: "btc"}, 
-                    value: {amount: 15.5, currency: "usd"}, 
+                    price: {amount: 15.5, currency: "usd"}, 
                     out: {amount: 150, currency: "usd"} }
                 ] }
 }
