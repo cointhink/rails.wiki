@@ -18,7 +18,7 @@ Input
   "jsonrpc" : "2.0",
   "method"  : "arbitrage",
   "params"  : { "exchanges": ["mtgox", "btce", "bitfloor"],
-                "currencies": ["usd", "btc"] }
+                "currency": "usd" }
 }
 ```
 
