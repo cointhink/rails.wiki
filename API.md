@@ -17,7 +17,7 @@ Input
 {
   "jsonrpc" : "2.0",
   "method"  : "arbitrage",
-  "params"  : { "markets": ["mtgox", "btce", "bitfloor"] }
+  "params"  : { "exchanges": ["mtgox", "btce", "bitfloor"] }
 }
 ```
 
@@ -25,7 +25,9 @@ Output
 ```
 { 
   "jsonrpc" : "2.0"
-  "result"  : { "markets": ["mtgox", "btce", "bitfloor"],
+  "result"  : { "exchanges": [{"mtgox": ["usd/btc","btc/usd"]}, 
+                               "btce": ["usd/btc","btc/usd"],
+                               "bitfloor": ["usd/btc","btc/usd"]},
                 "snapshot": {"id": "12bu32", date: "2013-03-02T12:12:10Z"},
                 "balance_in": {"amount": 2549.99, "currency": "usd"},
                 "balance_out": {"amount": 2626.78, "currency": "usd"},
