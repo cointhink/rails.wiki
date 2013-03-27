@@ -31,7 +31,7 @@ Output
                 "balance_out": {"amount": 2626.78, "currency": "usd"},
                 "trades" : [ 
                   { market: "btce", action: "buy", 
-                    amount: {amount: 40.0, currency: "btc"}, 
+                    in: {amount: 40.0, currency: "btc"}, 
                     value: {amount: 15.5, currency: "usd"}, 
                     out: {amount: 150, currency: "usd"} }
                 ] }
