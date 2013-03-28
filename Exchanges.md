@@ -23,6 +23,8 @@ done
 ## Bitcoin-24 (EURO)
 https://bitcoin-24.com/user_api
 
+https://bitcoin-24.com/api/EUR/orderbook.json 
+
 ## icbit.se
 https://icbit.se/api
 
