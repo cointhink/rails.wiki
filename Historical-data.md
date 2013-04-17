@@ -1,5 +1,4 @@
-
-# mtgox history
+### mtgox history
 
 ## from api
 https://data.mtgox.com/api/2/BTCUSD/money/trades/fetch?since=1366141989513529
