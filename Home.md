@@ -7,3 +7,5 @@ This code is running at https://cointhink.com
 [[Exchanges]] List
 
 [[Roadmap]]
+
+[[Historical Data]]
