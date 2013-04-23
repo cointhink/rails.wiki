@@ -1,6 +1,6 @@
 ## March 2013
 
-* API v0
+* JSON-RPC API v0
 
 ## April 2013
 
