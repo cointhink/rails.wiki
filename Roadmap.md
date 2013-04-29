@@ -9,5 +9,5 @@
 * tweets about interesting events
 * Monthly data bundles
 * Exchange selection
-* Mtgox simulated api
-* Bot/sandbox trading engine
+* Mtgox API emulation
+* Bot/sandbox trading engine/platform
