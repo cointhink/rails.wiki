@@ -11,6 +11,9 @@
   * Exchange selection
 * tweets about interesting events
 * Monthly data bundles
-* Mtgox API emulation
-* Bot/sandbox trading engine/platform
+* Algorithmic trading
+  * Mtgox API emulation
+  * Script management
+  * javascript execution environment
 * Bitcoin deposits
+* Multiple poll-workers
