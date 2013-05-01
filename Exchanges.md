@@ -1,3 +1,9 @@
+# Acceptance Criteria
+
+* API ticker call
+* API full depth call
+* significant daily volume
+
 ## Mtgox
 done
 
