@@ -18,3 +18,8 @@
 * Bitcoin deposits (April)
 * Multiple poll-workers (May)
 * Rethinkdb(May)
+* Design/UX
+  * landing page exchange list
+    * standard deviation
+    * logo
+    * exchange.display_name
