@@ -6,15 +6,15 @@
 * Landing page menu
 
 ## Open ideas
-* API based web front end
-* Arbitrage page
+* API based web front end(March)
+* Arbitrage page(March)
   * Calendar & URL for date based queries
   * Exchange selection
-* Monthly data bundles
-* Algorithmic trading
+* Monthly data bundles (March)
+* Algorithmic trading (April)
   * Mtgox API emulation
   * Script management
   * javascript execution environment
-* Bitcoin deposits
-* Multiple poll-workers
-* Rethinkdb
+* Bitcoin deposits (April)
+* Multiple poll-workers (May)
+* Rethinkdb(May)
