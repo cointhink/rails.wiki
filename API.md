@@ -1,20 +1,20 @@
 # Overview of v1 API
 
-The API has a REST interface for common queries, and a JSONRPC interface for more complex operations.
+The API has a REST interface for common queries, and a JSONRPC endpoint for more complex operations.
 
 # JSON-RPC
 Post a json document to the base url and get a json document in return. 
 See http://www.jsonrpc.org/specification#examples
 
-Base url: https://cointhink.com/api/v0/jsonrpc
+Endpoint url: https://cointhink.com/api/v0/jsonrpc
 
 # Methods
 
 ## Arbitrage
 
 Input
-### exchanges: an array of strings for each exchange to consider
-### currency: currency to use for buying and selling BTC
+### exchanges: a list of exchange names to include in the arbitrage calculation. (default: all active exchanges)
+### currency: currency to use for buying and selling BTC (default USD)
 
 ```
 {
@@ -42,6 +42,11 @@ Output
                     out: {amount: 150, currency: "usd"} }
                 ] }
 }
+```
+Example
+```
+$ curl -X POST -d '{"jsonrpc":"2.0","method":"arbitrage"}' https://cointhink.com/api/v0/jsonrpc
+{"jsonrpc":"2.0","id":"a1642274-5b56-4532-8773-b0a2b583b5da","result":{"cache":"2013-05-01T20:45:06+00:00","snapshot":{"id":23452,"date":"2013-05-01T20:40:04+00:00"},"exchanges":{"bitstamp":"usd/btc","mtgox":"usd/btc","campbx":"usd/btc","btce":"usd/btc"},"balance_in":{"amount":39.72,"currency":"usd"},"balance_out":{"amount":40.42,"currency":"usd"}}}
 ```
 
 # REST (in development)
