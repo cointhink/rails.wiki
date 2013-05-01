@@ -3,6 +3,7 @@
 * JSON-RPC API v0
 
 ## April 2013
+* Landing page menu
 
 ## Open ideas
 * API based web front end
