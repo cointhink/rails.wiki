@@ -4,6 +4,7 @@
 
 ## April 2013
 
+## Open ideas
 * API based web front end
 * Calendar & URL for date based queries
 * tweets about interesting events
@@ -11,3 +12,4 @@
 * Exchange selection
 * Mtgox API emulation
 * Bot/sandbox trading engine/platform
+* Bitcoin deposits
