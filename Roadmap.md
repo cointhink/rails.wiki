@@ -23,3 +23,5 @@
     * standard deviation
     * logo
     * exchange.display_name
+* Snapshot.standard_deviation, Market.middle_price
+
