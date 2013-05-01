@@ -12,10 +12,11 @@ Usage example:
 $ curl -X POST -d '{"jsonrpc":"2.0","method":"arbitrage"}' https://cointhink.com/api/v0/jsonrpc
 {"jsonrpc":"2.0","id":"a1642274-5b56-4532-8773-b0a2b583b5da",
  "result":{"cache":"2013-05-01T20:45:06+00:00",
- "snapshot":{"id":23452,"date":"2013-05-01T20:40:04+00:00"},
- "exchanges":{"bitstamp":"usd/btc","mtgox":"usd/btc","campbx":"usd/btc","btce":"usd/btc"},
- "balance_in":{"amount":39.72,"currency":"usd"},
- "balance_out":{"amount":40.42,"currency":"usd"}}
+   "snapshot":{"id":23452,"date":"2013-05-01T20:40:04+00:00"},
+   "exchanges":{"bitstamp":"usd/btc","mtgox":"usd/btc","campbx":"usd/btc","btce":"usd/btc"},
+   "balance_in":{"amount":39.72,"currency":"usd"},
+   "balance_out":{"amount":40.42,"currency":"usd"}
+  }
 }
 ```
 
@@ -62,17 +63,13 @@ Base URL https://cointhink.com/api/v1
 
 ### Arbitrage
 
-Path: /arbitrage/<exchange_1>/<exchange_2>/...
-
-Example: https://cointhink.com/api/v1/arbitrage/mtgox/btce/bitfloor
+https://cointhink.com/api/v1/arbitrage/<exchange name>/<exchange name>/...
 
 Description: Calculate the arbitrage opportunity between the given exchanges. At least two exchanges are required.
 
 ### Order book set
 
-Path: /orderbookset/<id>
-
-Example: https://cointhink.com/api/v1/orderbookset/12bue4
+https://cointhink.com/api/v1/orderbookset/<id>
 
 Description: Retrieve the set of orderbooks for the given id, or the most recent orderbook set if no <id> is given.
 
