@@ -10,7 +10,6 @@
 * Arbitrage page
   * Calendar & URL for date based queries
   * Exchange selection
-* tweets about interesting events
 * Monthly data bundles
 * Algorithmic trading
   * Mtgox API emulation
@@ -18,3 +17,4 @@
   * javascript execution environment
 * Bitcoin deposits
 * Multiple poll-workers
+* Rethinkdb
