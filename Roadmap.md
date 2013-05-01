@@ -6,10 +6,11 @@
 
 ## Open ideas
 * API based web front end
-* Calendar & URL for date based queries
+* Arbitrage page
+  * Calendar & URL for date based queries
+  * Exchange selection
 * tweets about interesting events
 * Monthly data bundles
-* Exchange selection
 * Mtgox API emulation
 * Bot/sandbox trading engine/platform
 * Bitcoin deposits
