@@ -2,7 +2,7 @@
 
 The API has a REST interface for common queries, and a JSONRPC 2.0 endpoint for more complex operations.
 
-# JSON-RPC
+## JSON-RPC
 Post a json document to the base url and get a json document in return. 
 
 Endpoint url: https://cointhink.com/api/v0/jsonrpc
@@ -20,13 +20,13 @@ $ curl -X POST -d '{"jsonrpc":"2.0","method":"arbitrage"}' https://cointhink.com
 ```
 
 
-# Methods
+## Methods
 
-## Arbitrage
+### Arbitrage
 
 Input
-### exchanges: a list of exchange names to include in the arbitrage calculation. (default: all active exchanges)
-### currency: currency to use for buying and selling BTC (default USD)
+* exchanges: a list of exchange names to include in the arbitrage calculation. (default: all active exchanges)
+* currency: currency to use for buying and selling BTC (default USD)
 
 ```
 {
@@ -56,11 +56,11 @@ Output
 }
 ```
 
-# REST (in development)
+## REST (in development)
 
 Base URL https://cointhink.com/api/v1
 
-## Arbitrage
+### Arbitrage
 
 https://cointhink.com/api/v1/arbitrage/mtgox/btce/bitfloor
 
@@ -68,7 +68,7 @@ Path: /arbitrage/<exchange_1>/<exchange_2>/...
 
 Description: Calculate the arbitrage opportunity between the given exchanges. At least two exchanges are required.
 
-## Order book set
+### Order book set
 Example: https://cointhink.com/api/v1/orderbookset/12bue4
 
 Path: /orderbookset/<id>
@@ -76,7 +76,7 @@ Path: /orderbookset/<id>
 Description: Retrieve the set of orderbooks for the given id, or the most recent orderbook set if no <id> is given.
 
 
-## Exchanges
+### Exchanges
 
 https://cointhink.com/api/v1/exchanges
 
