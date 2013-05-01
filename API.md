@@ -62,16 +62,17 @@ Base URL https://cointhink.com/api/v1
 
 ### Arbitrage
 
-https://cointhink.com/api/v1/arbitrage/mtgox/btce/bitfloor
-
 Path: /arbitrage/<exchange_1>/<exchange_2>/...
+
+Example: https://cointhink.com/api/v1/arbitrage/mtgox/btce/bitfloor
 
 Description: Calculate the arbitrage opportunity between the given exchanges. At least two exchanges are required.
 
 ### Order book set
-Example: https://cointhink.com/api/v1/orderbookset/12bue4
 
 Path: /orderbookset/<id>
+
+Example: https://cointhink.com/api/v1/orderbookset/12bue4
 
 Description: Retrieve the set of orderbooks for the given id, or the most recent orderbook set if no <id> is given.
 
