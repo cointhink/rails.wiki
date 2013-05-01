@@ -35,3 +35,7 @@ https://icbit.se/api
 
 ## CampBX
 done
+
+## Vircurex
+https://vircurex.com/welcome/api
+
