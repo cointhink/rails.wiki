@@ -28,3 +28,5 @@ https://bitcoin-24.com/api/EUR/orderbook.json
 ## icbit.se
 https://icbit.se/api
 
+## CampBX
+done
