@@ -1,10 +1,9 @@
 # Overview of v1 API
 
-The API has a REST interface for common queries, and a JSONRPC endpoint for more complex operations.
+The API has a REST interface for common queries, and a JSONRPC 2.0 endpoint for more complex operations.
 
 # JSON-RPC
 Post a json document to the base url and get a json document in return. 
-See http://www.jsonrpc.org/specification#examples
 
 Endpoint url: https://cointhink.com/api/v0/jsonrpc
 
