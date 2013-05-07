@@ -16,6 +16,9 @@
   * Script management
   * javascript execution environment
 * Bitcoin deposits (April)
+  * Display balance
+  * Display transaction history
+  * Receiving address
 * Multiple poll-workers (May)
 * Rethinkdb(May)
 * Design/UX
