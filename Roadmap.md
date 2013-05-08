@@ -27,4 +27,6 @@
     * logo
     * exchange.display_name
 * Snapshot.standard_deviation, Market.middle_price
-
+* Cointainer project
+  * Hit bitcoind/etc list-since-block for new transactions
+  * Put transactions into db for webapp
