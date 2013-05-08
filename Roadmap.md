@@ -5,6 +5,13 @@
 ## April 2013
 * Landing page menu
 
+## May 2013
+* Design/UX
+  * landing page exchange list
+    * standard deviation
+    * logo
+    * exchange.display_name
+
 ## Open ideas
 * API based web front end(March)
 * Arbitrage page(March)
@@ -21,11 +28,6 @@
   * Receiving address
 * Multiple poll-workers (May)
 * Rethinkdb(May)
-* Design/UX
-  * landing page exchange list
-    * standard deviation
-    * logo
-    * exchange.display_name
 * Snapshot.standard_deviation, Market.middle_price
 * Cointainer project
   * Hit bitcoind/etc list-since-block for new transactions
