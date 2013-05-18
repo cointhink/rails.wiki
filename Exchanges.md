@@ -39,5 +39,5 @@ https://icbit.se/api
 done
 
 ## Vircurex
-https://vircurex.com/welcome/api
+https://vircurex.com/api/orderbook.json?base=BTC&alt=USD
 
