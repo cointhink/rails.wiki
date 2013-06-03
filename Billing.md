@@ -1,6 +1,6 @@
 ## Approaches
 
-Free level. 
+Free to create/manage/run scripts.
 
 ### Buy premium access to historical data
 
