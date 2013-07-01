@@ -41,3 +41,7 @@ done
 ## Vircurex
 https://vircurex.com/api/orderbook.json?base=BTC&alt=USD
 
+## BTCChina
+https://data.btcchina.com/data/ticker
+https://data.btcchina.com/data/orderbook
+
