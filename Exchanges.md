@@ -45,10 +45,10 @@ https://vircurex.com/api/orderbook.json?base=BTC&alt=USD
 https://data.btcchina.com/data/ticker
 https://data.btcchina.com/data/orderbook
 
-## Cryptsy
+## Cryptsy 
 https://www.cryptsy.com/api.php?method=orderdata
 
-## Coins-e
+## Coins-e (India)
 no api
 
 
