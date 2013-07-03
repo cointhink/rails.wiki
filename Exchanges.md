@@ -45,7 +45,7 @@ https://vircurex.com/api/orderbook.json?base=BTC&alt=USD
 https://data.btcchina.com/data/ticker
 https://data.btcchina.com/data/orderbook
 
-## Cryptsy 
+## Cryptsy (USA, Florida)
 https://www.cryptsy.com/api.php?method=orderdata
 
 ## Coins-e (India)
