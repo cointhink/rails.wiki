@@ -9,7 +9,9 @@ https://data.mtgox.com/api/2/BTCUSD/money/ticker_fast
 done
 
 ## BTC-E
-done
+https://btc-e.com/api/2/btc_usd/depth
+https://btc-e.com/api/2/btc_usd/ticker
+
 
 ## BitFloor
 done
