@@ -67,6 +67,7 @@ no api
 ##### mcxnow
 (Oct 2013)
   * ltc/btc volume 6223
+  * crazy-weird hybrid-API with weblogin, unusable
 
 ##### coins-e
 (Oct 2013)
