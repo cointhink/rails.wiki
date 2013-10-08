@@ -3,56 +3,71 @@
 * public API full depth call
 * significant daily volume
 
-## Mtgox
-https://data.mtgox.com/api/2/BTCUSD/money/ticker_fast
+##### Mtgox
+  * api: https://data.mtgox.com/api/2/BTCUSD/money/ticker_fast
 
-done
-
-## BTC-E
+##### BTC-E
 https://btc-e.com/api/2/btc_usd/depth
 https://btc-e.com/api/2/btc_usd/ticker
 
-
-## BitFloor
+##### BitFloor
 done
 
-## BitStamp
+##### BitStamp
 done
 
-## InterSango
+##### InterSango
 done
 
 ## CrypoXChange
 done
 
-## The Rock
+##### The Rock
 https://www.therocktrading.com/api/orderbook/USD
 (near-zero volume)
 
-## Bitcoin-Central
+##### Bitcoin-Central
 
-## Bitcoin-24 (EURO)
+##### Bitcoin-24 (EURO)
 https://bitcoin-24.com/user_api
 
 https://bitcoin-24.com/api/EUR/orderbook.json 
 
-## icbit.se
+##### icbit.se
 https://icbit.se/api
 
-## CampBX
+##### CampBX
 done
 
-## Vircurex
+##### Vircurex
 https://vircurex.com/api/orderbook.json?base=BTC&alt=USD
 
-## BTCChina
+##### BTCChina
 https://data.btcchina.com/data/ticker
 https://data.btcchina.com/data/orderbook
 
-## Cryptsy (USA, Florida)
+##### Cryptsy (USA, Florida)
 https://www.cryptsy.com/api.php?method=orderdata
 
-## Coins-e (India)
+##### Coins-e (India)
 no api
 
+##### coinmkt
+(Oct 2013)
+no api
+
+##### bter
+(Oct 2013)
+
+##### crypto-trade
+(Oct 2013)
+
+##### mcxnow
+(Oct 2013)
+
+##### coins-e
+(Oct 2013)
+
+#### coinex
+(Oct 2013)
 
