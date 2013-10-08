@@ -19,7 +19,7 @@ done
 ##### InterSango
 done
 
-## CrypoXChange
+##### CrypoXChange
 done
 
 ##### The Rock
@@ -58,16 +58,21 @@ no api
 
 ##### bter
 (Oct 2013)
+  * ltc/btc volume 588
 
 ##### crypto-trade
 (Oct 2013)
+  * ltc/btc volume 342
 
 ##### mcxnow
 (Oct 2013)
+  * ltc/btc volume 6223
 
 ##### coins-e
 (Oct 2013)
+  * ltc/btc volume <1
 
 #### coinex
 (Oct 2013)
+  * ltc/btc volume 5
 
