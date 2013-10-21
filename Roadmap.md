@@ -12,6 +12,16 @@
     * logo
     * exchange.display_name
 
+## Oct 2013
+ * script
+   * document inventory information
+   * setup historical replay, start date and end date
+   * define leaderboard reset period
+ * backend
+    * update rethinkdb
+ * history controls on arbitrage views
+ * mtgox trade history in /exchanges/mtgox
+
 ## Open ideas
 * API based web front end(March)
 * Arbitrage page(March)
