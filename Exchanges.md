@@ -77,3 +77,8 @@ no api
 (Oct 2013)
   * ltc/btc volume 5
 
+#### BitX
+(Oct 2013)
+  * South Africa
+  * btc/usd volume 12
+https://bitx.co.za/api/1/BTCZAR/orderbook
