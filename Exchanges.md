@@ -43,6 +43,7 @@ done
 https://vircurex.com/api/orderbook.json?base=BTC&alt=USD
 
 ##### BTCChina
+  * BTC/CNY volume 53,000 (Oct 2013)
 https://data.btcchina.com/data/ticker
 https://data.btcchina.com/data/orderbook
 
@@ -80,5 +81,5 @@ no api
 #### BitX
 (Oct 2013)
   * South Africa
-  * btc/usd volume 12
+  * BTC/ZAR volume 12
 https://bitx.co.za/api/1/BTCZAR/orderbook
