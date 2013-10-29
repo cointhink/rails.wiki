@@ -65,7 +65,7 @@ no api
 (Oct 2013)
   * ltc/btc volume 342
 
-##### mcxnow
+##### mcxnow Australia
 (Oct 2013)
   * ltc/btc volume 6223
   * crazy-weird hybrid-API with weblogin, unusable
