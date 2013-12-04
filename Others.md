@@ -11,4 +11,6 @@ https://www.quantopian.com/
   * Price: Free for now
 
 https://www.quantconnect.com/
+  * Language: C#
+
 
