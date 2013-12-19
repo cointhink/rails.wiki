@@ -83,3 +83,7 @@ no api
   * South Africa
   * BTC/ZAR volume 12
 https://bitx.co.za/api/1/BTCZAR/orderbook
+
+#### coinedup
+https://api.coinedup.com/
+  * ltc/btc 
