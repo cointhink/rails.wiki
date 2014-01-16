@@ -60,6 +60,8 @@ no api
 ##### bter
 (Oct 2013)
   * ltc/btc volume 588
+  * https://bter.com/api
+  * DOGE/btc
 
 ##### crypto-trade
 (Oct 2013)
