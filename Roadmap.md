@@ -23,21 +23,21 @@
  * mtgox trade history in /exchanges/mtgox
 
 ## Open ideas
-* API based web front end(March)
-* Arbitrage page(March)
+* API based web front end(2013-March)
+* Arbitrage page(2013-March)
   * Calendar & URL for date based queries
   * Exchange selection
-* Monthly data bundles (March)
-* Algorithmic trading (April)
+* Monthly data bundles (2013-March)
+* Algorithmic trading (2013-April)
   * Mtgox API emulation
   * Script management
   * javascript execution environment
-* Bitcoin deposits (April)
+* Bitcoin deposits (2013-April)
   * Display balance
   * Display transaction history
   * Receiving address
-* Multiple poll-workers (May)
-* Rethinkdb(May)
+* Multiple poll-workers (2013-May)
+* Rethinkdb(2013-May)
 * Snapshot.standard_deviation, Market.middle_price
 * Cointainer project
   * Hit bitcoind/etc list-since-block for new transactions
