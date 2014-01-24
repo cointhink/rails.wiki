@@ -11,3 +11,8 @@ Requirements for scripting
 
 * Language options
   * Js/Node
+
+* Interfaces
+  * key/value store (with synchronous api)
+  * exchange orderbook data (including historical)
+  * notices: new orderbook data
