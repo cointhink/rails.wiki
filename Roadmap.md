@@ -22,6 +22,11 @@
  * history controls on arbitrage views
  * mtgox trade history in /exchanges/mtgox
 
+## Jan 2014
+  * New script engine
+  * User alert config
+  * Android alert
+
 ## Open ideas
 * API based web front end(2013-March)
 * Arbitrage page(2013-March)
