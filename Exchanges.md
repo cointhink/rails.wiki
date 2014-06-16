@@ -89,3 +89,8 @@ https://bitx.co.za/api/1/BTCZAR/orderbook
 #### coinedup
 https://api.coinedup.com/
   * ltc/btc 
+
+#### x-bt
+(Jun 2014)
+  * btc/ltc/namecoin
+https://x-bt.com/api
