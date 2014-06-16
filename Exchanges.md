@@ -94,3 +94,9 @@ https://api.coinedup.com/
 (Jun 2014)
   * btc/ltc/namecoin
 https://x-bt.com/api
+
+#### huobi
+https://bitcointalk.org/index.php?topic=520040.0
+
+## Excellent list
+bitcoincharts.com/markets
