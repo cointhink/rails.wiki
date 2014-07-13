@@ -88,7 +88,8 @@ https://bitx.co.za/api/1/BTCZAR/orderbook
 
 #### coinedup
 https://api.coinedup.com/
-  * ltc/btc 
+  * ltc/btc
+  * doge/btc
 
 #### x-bt
 (Jun 2014)
@@ -98,5 +99,10 @@ https://x-bt.com/api
 #### huobi
 https://bitcointalk.org/index.php?topic=520040.0
 
+#### mintpal
+  * doge/btc
+https://www.mintpal.com/api/v2
+
 ## Excellent list
 bitcoincharts.com/markets
+
