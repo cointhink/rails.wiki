@@ -100,6 +100,7 @@ https://x-bt.com/api
 https://bitcointalk.org/index.php?topic=520040.0
 
 #### mintpal
+(Jul 2014)
   * doge/btc
 https://www.mintpal.com/api/v2
 
