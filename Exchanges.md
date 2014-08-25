@@ -102,6 +102,8 @@ https://bitcointalk.org/index.php?topic=520040.0
 #### mintpal
 (Jul 2014)
   * doge/btc
+  * btc 24 hr 461BTC (Aug2014)
+  * doge 24 hr 148BTC (Aug2014)
 https://www.mintpal.com/api/v2
 
 ## Excellent list
