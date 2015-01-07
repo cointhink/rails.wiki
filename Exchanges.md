@@ -106,6 +106,14 @@ https://bitcointalk.org/index.php?topic=520040.0
   * doge 24 hr 148BTC (Aug2014)
 https://www.mintpal.com/api/v2
 
+#### bitfinex
+(Jan 2015)
+  * btc 24 hr 37,000btc (Jan2015)
+  * ltc 24 hr 51,000ltc (Jan2015)
+  * British Virgin Islands
+  * https://api.bitfinex.com/v1
+  * GET /book/:symbol
+
 ## Excellent list
 bitcoincharts.com/markets
 
