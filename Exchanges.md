@@ -60,8 +60,8 @@ no api
 ##### BTER
 (Oct 2013)
   * ltc/btc volume 588
-  * https://bter.com/api
-  * DOGE/btc volume 588 (Jan2015)
+  * DOGE/btc volume 530btc (Jan2015)
+  * http://data.bter.com/api/1/depth/doge_btc
 
 ##### crypto-trade
 (Oct 2013)
@@ -113,6 +113,12 @@ https://www.mintpal.com/api/v2
   * British Virgin Islands
   * https://api.bitfinex.com/v1
   * GET /book/:symbol
+
+#### bleutrade
+(Jan 2015)
+  * Brazil
+  * dogebtc 24 hr volume 1,638,715doge
+  * https://bleutrade.com/api/v2/public/getorderbook?market=doge_usd&type=all&depth=100
 
 ## Excellent list
 bitcoincharts.com/markets
