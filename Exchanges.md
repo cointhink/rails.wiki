@@ -120,6 +120,12 @@ https://www.mintpal.com/api/v2
   * dogebtc 24 hr volume 1,638,715doge
   * https://bleutrade.com/api/v2/public/getorderbook?market=doge_usd&type=all&depth=100
 
+#### coins-e
+(Jan 2015)
+  * Canada
+  * dogebtc 24 hr 1,437,807doge
+  * https://www.coins-e.com/api/v2/market/doge_btc/depth/
+
 ## Excellent list
 bitcoincharts.com/markets
 
