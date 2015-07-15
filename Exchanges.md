@@ -126,6 +126,12 @@ https://www.mintpal.com/api/v2
   * dogebtc 24 hr 1,437,807doge
   * https://www.coins-e.com/api/v2/market/doge_btc/depth/
 
+#### Kraken
+(Jul 2015)
+  * San Fran
+  * https://api.kraken.com/0/public/Depth?pair=XXBTZUSD
+
+
 ## Excellent list
 bitcoincharts.com/markets
 
