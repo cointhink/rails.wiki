@@ -131,6 +131,9 @@ https://www.mintpal.com/api/v2
   * San Fran
   * https://api.kraken.com/0/public/Depth?pair=XXBTZUSD
 
+#### Poloniex
+  * USA
+  * https://poloniex.com/support/api (websocket)
 
 ## Excellent list
 bitcoincharts.com/markets
