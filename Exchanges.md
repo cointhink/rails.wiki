@@ -134,6 +134,9 @@ https://www.mintpal.com/api/v2
 #### Poloniex
   * USA
   * https://poloniex.com/support/api (websocket)
+  * wss://api.poloniex.com  WAMP protocol
+
+
 
 ## Excellent list
 bitcoincharts.com/markets
