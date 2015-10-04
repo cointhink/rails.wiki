@@ -130,12 +130,13 @@ https://www.mintpal.com/api/v2
 (Jul 2015)
   * San Fran
   * https://api.kraken.com/0/public/Depth?pair=XXBTZUSD
+  * ETH?
 
 #### Poloniex
   * USA
   * https://poloniex.com/support/api (websocket)
   * wss://api.poloniex.com  WAMP protocol
-
+  * ETH
 
 
 ## Excellent list
