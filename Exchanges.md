@@ -137,6 +137,7 @@ https://www.mintpal.com/api/v2
   * https://poloniex.com/support/api (websocket)
   * wss://api.poloniex.com  WAMP protocol
   * ETH
+  * https://poloniex.com/public?command=returnOrderBook&currencyPair=BTC_XPM
 
 
 ## Excellent list
