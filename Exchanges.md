@@ -138,6 +138,8 @@ https://www.mintpal.com/api/v2
   * wss://api.poloniex.com  WAMP protocol
   * ETH book https://poloniex.com/public?command=returnOrderBook&currencyPair=BTC_ETH
 
+#### Gemini
+  * https://api.gemini.com/v1/book/BTCUSD
 
 ## Excellent list
 bitcoincharts.com/markets
