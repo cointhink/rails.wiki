@@ -128,7 +128,7 @@ https://www.mintpal.com/api/v2
 
 #### Kraken
 (Jul 2015)
-  * San Fran
+  * USA San Fran
   * https://api.kraken.com/0/public/Depth?pair=XXBTZUSD
   * ETH https://api.kraken.com/0/public/Depth?pair=XETHXXBT
 
@@ -139,6 +139,7 @@ https://www.mintpal.com/api/v2
   * ETH book https://poloniex.com/public?command=returnOrderBook&currencyPair=BTC_ETH
 
 #### Gemini
+  * USA NYC
   * https://api.gemini.com/v1/book/BTCUSD
 
 ## Excellent list
