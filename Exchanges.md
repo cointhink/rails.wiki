@@ -142,6 +142,11 @@ https://www.mintpal.com/api/v2
   * USA NYC
   * https://api.gemini.com/v1/book/BTCUSD
 
+#### Bitrex
+  * USA NYC
+  * https://bittrex.com/api/v1.1/public/getorderbook?type=both&market=BTC-ETH
+
+
 ## Excellent list
 bitcoincharts.com/markets
 
