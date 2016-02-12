@@ -133,16 +133,19 @@ https://www.mintpal.com/api/v2
   * ETH https://api.kraken.com/0/public/Depth?pair=XETHXXBT
 
 #### Poloniex
+(Aug 2015)
   * USA
   * https://poloniex.com/support/api (websocket)
   * wss://api.poloniex.com  WAMP protocol
   * ETH book https://poloniex.com/public?command=returnOrderBook&currencyPair=BTC_ETH
 
 #### Gemini
+(Oct 2015)
   * USA NYC
   * https://api.gemini.com/v1/book/BTCUSD
 
 #### Bitrex
+(Jan 2016)
   * USA NYC
   * https://bittrex.com/api/v1.1/public/getorderbook?type=both&market=BTC-ETH
 
