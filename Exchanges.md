@@ -149,6 +149,11 @@ https://www.mintpal.com/api/v2
   * USA NYC
   * https://bittrex.com/api/v1.1/public/getorderbook?type=both&market=BTC-ETH
 
+#### yobit
+(May 2016)
+  * Russia?
+  * https://yobit.net/api/3/depth/lsk_btc
+
 
 ## Excellent list
 bitcoincharts.com/markets
