@@ -154,6 +154,11 @@ https://www.mintpal.com/api/v2
   * Russia?
   * https://yobit.net/api/3/depth/lsk_btc
 
+#### Bloombit
+(May 2016)
+  * London
+  * https://bloombit.net/api/market/orderbook?currency=21&type=sell
+  * https://bloombit.net/api/market/orderbook?currency=21&type=buy
 
 ## Excellent list
 bitcoincharts.com/markets
