@@ -163,3 +163,7 @@ https://www.mintpal.com/api/v2
 ## Excellent list
 bitcoincharts.com/markets
 
+#### Cryptopia
+(May 2017)
+  * New Zealand
+  * https://www.cryptopia.co.nz/api/GetMarketOrders/DOT_BTC
