@@ -167,3 +167,8 @@ bitcoincharts.com/markets
 (May 2017)
   * New Zealand
   * https://www.cryptopia.co.nz/api/GetMarketOrders/DOT_BTC
+
+#### OKex
+(Feb 2018)
+  * Hongkong
+  * https://www.okex.com/api/v1/depth.do?symbol=ltc_btc
