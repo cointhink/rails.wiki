@@ -172,3 +172,7 @@ bitcoincharts.com/markets
 (Feb 2018)
   * Hongkong
   * https://www.okex.com/api/v1/depth.do?symbol=ltc_btc
+
+#### CATex
+(Oct 2019)
+  * No API, interesting exchange anyways
