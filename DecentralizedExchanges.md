@@ -1,5 +1,10 @@
+## radarrelay.com (oct 2019)
+https://developers.radarrelay.com/api/feed-api/markets
 
-## idex.market
+## ddex.io (oct 2019)
+https://api.ddex.io/v4/markets/:marketId
+
+## idex.market (mar 2018)
 
 ```
 $ curl -d '' https://api.idex.market/returnTicker|jq .
