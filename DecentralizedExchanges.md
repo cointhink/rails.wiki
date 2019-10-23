@@ -2,7 +2,6 @@
 
 https://developers.radarrelay.com/api/feed-api/markets
 
-https://developers.radarrelay.com/api/feed-api/markets
 
 ## ddex.io (oct 2019)
 
