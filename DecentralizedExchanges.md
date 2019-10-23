@@ -9,7 +9,7 @@ $ curl https://api.radarrelay.com/v2/markets/weth-dai/book|jq
 
 ### Orderbooks
 ```
-$ for pair in `curl https://api.radarrelay.com/v2/markets/|jq -r '.[]| .id'`;do curl "https://api.radarrelay.com/v2/markets/$pair/book"|jq ; done 
+$ for pair in `curl https://api.radarrelay.com/v2/markets/|jq -r '.[]| .id'`;do echo -n "$pair "; curl "https://api.radarrelay.com/v2/markets/$pair/stats"|jq -r .volume24Hour; done 
 ```
 
 ## ddex.io (oct 2019)
