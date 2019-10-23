@@ -8,7 +8,9 @@ $ curl https://api.radarrelay.com/v2/markets/|jq
 $ curl https://api.radarrelay.com/v2/markets/weth-dai/book|jq
 
 ### Orderbooks
+```
 $ for pair in `curl https://api.radarrelay.com/v2/markets/|jq -r '.[]| .id'`;do curl "https://api.radarrelay.com/v2/markets/$pair/book"|jq ; done 
+```
 
 ## ddex.io (oct 2019)
 
