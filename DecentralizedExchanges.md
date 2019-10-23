@@ -1,13 +1,20 @@
 ## radarrelay.com (oct 2019)
 
 https://developers.radarrelay.com/api/feed-api/markets
+### Market List
+$ curl https://api.radarrelay.com/v2/markets/|jq
+
+### Market orderbook
+$ curl https://api.radarrelay.com/v2/markets/weth-dai/book|jq
 
 
 ## ddex.io (oct 2019)
 
-https://docs.ddex.io/#get-a-market
+### Market List
+$ curl https://api.ddex.io/v4/markets|jq .data.markets
 
-https://api.ddex.io/v4/markets/:marketId
+### Market orderbook
+$ curl https://api.ddex.io/v4/markets/ETH-USDT/orderbook|jq .data
 
 ## idex.market (mar 2018)
 
