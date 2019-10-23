@@ -12,6 +12,17 @@ $ curl https://api.radarrelay.com/v2/markets/weth-dai/book|jq
 $ for pair in `curl https://api.radarrelay.com/v2/markets/|jq -r '.[]| .id'`;do echo -n "$pair "; curl "https://api.radarrelay.com/v2/markets/$pair/stats"|jq -r .volume24Hour; done 
 ```
 
+```
+0.0008925 ZRX-WETH
+0.014023547991542285 BAT-WETH
+1.29775852186389 LPT-WETH
+73.55283665076205 MKR-WETH
+470 MKR-DAI
+1331.028293028459 USDC-WETH
+130460.58474380594 USDC-DAI
+701820.9769726633 WETH-DAI
+```
+
 ## ddex.io (oct 2019)
 
 ### Market List
