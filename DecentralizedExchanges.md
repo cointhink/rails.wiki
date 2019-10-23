@@ -7,6 +7,8 @@ $ curl https://api.radarrelay.com/v2/markets/|jq
 ### Market orderbook
 $ curl https://api.radarrelay.com/v2/markets/weth-dai/book|jq
 
+### Orderbooks
+$ for pair in `curl https://api.radarrelay.com/v2/markets/|jq -r '.[]| .id'`;do curl "https://api.radarrelay.com/v2/markets/$pair/book"|jq ; done 
 
 ## ddex.io (oct 2019)
 
@@ -15,6 +17,17 @@ $ curl https://api.ddex.io/v4/markets|jq .data.markets
 
 ### Market orderbook
 $ curl https://api.ddex.io/v4/markets/ETH-USDT/orderbook|jq .data
+
+```
+$ curl https://api.ddex.io/v4/markets|jq -j '.data.markets[] |{id, quoteAssetVolume24h}'
+{
+  "id": "ETH-DAI",
+  "quoteAssetVolume24h": "186592.534022"
+}{
+  "id": "ETH-USDT",
+  "quoteAssetVolume24h": "34085.598566"
+}                  
+```
 
 ## idex.market (mar 2018)
 
