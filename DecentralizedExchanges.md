@@ -1,7 +1,13 @@
 ## radarrelay.com (oct 2019)
+
+https://developers.radarrelay.com/api/feed-api/markets
+
 https://developers.radarrelay.com/api/feed-api/markets
 
 ## ddex.io (oct 2019)
+
+https://docs.ddex.io/#get-a-market
+
 https://api.ddex.io/v4/markets/:marketId
 
 ## idex.market (mar 2018)
