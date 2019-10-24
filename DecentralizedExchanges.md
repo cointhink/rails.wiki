@@ -25,11 +25,13 @@ $ for pair in `curl https://api.radarrelay.com/v2/markets/|jq -r '.[]| .id'`;do 
 
 ## ddex.io (oct 2019)
 
+https://docs.ddex.io/
+
 ### Market List
 $ curl https://api.ddex.io/v4/markets|jq .data.markets
 
 ### Market orderbook
-$ curl https://api.ddex.io/v4/markets/ETH-USDT/orderbook|jq .data
+$ curl https://api.ddex.io/v4/markets/ETH-USDT/orderbook'?level=3' |jq .data
 
 ```
 $ curl https://api.ddex.io/v4/markets|jq -j '.data.markets[] |{id, quoteAssetVolume24h}'
